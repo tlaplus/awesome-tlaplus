@@ -71,6 +71,7 @@ TLA+ is a formal specification and verification language to help engineers desig
 * Specula: https://github.com/specula-org/Specula/
 * Better-comments (VSCode): https://github.com/alygin/better-comments
 * TLC command-line wrapper: https://github.com/pmer/tla-bin
+* TLA+ Model Checking Helper: https://github.com/JwP-O7O/tla-plus-model-checking-helper — Pure Python CLI for statically linting `.tla` specs, diagnosing TLC counterexamples with state-by-state diffs and lasso analysis, generating `.cfg` files, and scaffolding distributed-systems patterns.
 
 ### Parsers
 
