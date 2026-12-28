@@ -114,6 +114,7 @@ TLA+ is a formal specification and verification language to help engineers desig
 | [TLA+ in support of AI code generation](https://medium.com/@polyglot_factotum/tla-in-support-of-ai-code-generation-9086fc9715c4) | Using TLA+ specs as prompts for AI agent-mode code generation, demonstrating that the AI preserves specified algorithm correctness. |
 | [Verified Spec Transpilation with Claude](https://will62794.github.io/verification/llms/compilation/2026/01/20/bespoke-compilation.html) | LLM-based verified transpilation from TLA+ specifications. |
 | [tla-specs](https://github.com/Alexander-N/tla-specs) | Collection of documented TLA+ explorations. |
+| [Improving system safety with TLA+](https://depot.dev/blog/tla-verification) | Model checking a container registry's garbage collector with an agent-written spec, and why deleting immutable blobs still needs S3 versioning. |
 
 ## Real-world specs (not part of [TLA+ Examples](https://github.com/tlaplus/examples))
 
